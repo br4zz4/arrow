@@ -6,7 +6,7 @@
 #  and the PATH entry added by the installer.
 #
 #  Usage:
-#    curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/uninstall.sh | bash
+#    curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/uninstall.sh | bash
 #
 #  Custom prefix:
 #    curl ... | PREFIX=~/.local bash

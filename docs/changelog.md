@@ -26,4 +26,4 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 - Colour-aware output (ANSI codes disabled when stdout is not a TTY)
 - Command aliases: `rm`/`remove`, `find`/`s`, `up`, `ls`, `log`
 
-[v1.0.0]: https://github.com/oporpino/arrow/releases/tag/v1.0.0
+[v1.0.0]: https://github.com/br4zz4/arrow/releases/tag/v1.0.0

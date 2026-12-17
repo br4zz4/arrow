@@ -9,7 +9,7 @@ Contributions are welcome! Here's how to get involved.
 
 ## Reporting bugs
 
-Open an issue at [github.com/oporpino/arrow/issues](https://github.com/oporpino/arrow/issues).
+Open an issue at [github.com/br4zz4/arrow/issues](https://github.com/br4zz4/arrow/issues).
 Please include:
 
 - Your Arch Linux version / kernel

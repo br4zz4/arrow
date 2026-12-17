@@ -32,7 +32,7 @@ DIST    := dist/arrow
 
 # ── Targets ───────────────────────────────────────────────────────────────────
 
-.PHONY: all build install uninstall clean-dist docs docs-build
+.PHONY: all build install uninstall clean-dist docs docs-build dist
 
 all: build
 
@@ -41,7 +41,7 @@ build: $(DIST)
 
 $(DIST): $(SRCS) | dist/
 	@printf '#!/usr/bin/env bash\n'                               >  $@
-	@printf '# arrow v%s\n' "$(VERSION)"                         >> $@
+	@printf '# arrow v%s\n' "$(patsubst v%,%,$(VERSION))"                         >> $@
 	@printf '# %s\n' "$(shell grep -oP '(?<=REPO=")[^"]+' src/version.sh)" >> $@
 	@printf '# SPDX-License-Identifier: MIT\n\n'                 >> $@
 	@for f in $(SRCS); do                     \
@@ -75,6 +75,15 @@ uninstall:
 	rm -f $(DESTDIR)$(ZSH_COMP)/_arrow
 	rm -f $(DESTDIR)$(FISH_COMP)/arrow.fish
 	@printf '  Uninstalled arrow\n'
+
+## dist — empacota bin/arrow e bin/arw em dist/arrow-$(VERSION).tar.gz
+dist: build
+	@rm -rf dist/pkg && mkdir -p dist/pkg/bin
+	@install -m755 $(DIST) dist/pkg/bin/arrow
+	@ln -s arrow dist/pkg/bin/arw
+	@tar -czf dist/arrow-$(VERSION).tar.gz -C dist/pkg bin
+	@rm -rf dist/pkg
+	@printf '  Packed dist/arrow-%s.tar.gz\n' "$(VERSION)"
 
 ## clean-dist — remove the dist/ directory
 clean-dist:

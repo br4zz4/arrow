@@ -130,5 +130,5 @@ $ arrow add spotify
 ---
 
 !!! info "Want to help?"
-    Open an issue or pull request at [github.com/oporpino/arrow](https://github.com/oporpino/arrow).
+    Open an issue or pull request at [github.com/br4zz4/arrow](https://github.com/br4zz4/arrow).
     New commands follow the pattern in `src/commands/` — each module is a focused, self-contained file.
