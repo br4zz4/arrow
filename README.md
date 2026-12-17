@@ -12,7 +12,7 @@ arrow aur add yay            # install from the AUR
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![AUR](https://img.shields.io/aur/version/arrow-cli)](https://aur.archlinux.org/packages/arrow-cli)
-[![GitHub release](https://img.shields.io/github/v/release/oporpino/arrow)](https://github.com/oporpino/arrow/releases)
+[![GitHub release](https://img.shields.io/github/v/release/br4zz4/arrow)](https://github.com/br4zz4/arrow/releases)
 
 ---
 
@@ -25,27 +25,27 @@ arrow aur add yay            # install from the AUR
 **One-liner (latest):**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh | bash
 ```
 
 **Specific version:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh \
+curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh \
   | ARROW_VERSION=v1.0.0 bash
 ```
 
 **Custom prefix** (no sudo needed):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh \
+curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh \
   | PREFIX=~/.local bash
 ```
 
 **From source:**
 
 ```bash
-git clone https://github.com/oporpino/arrow
+git clone https://github.com/br4zz4/arrow
 cd arrow
 make build
 sudo make install

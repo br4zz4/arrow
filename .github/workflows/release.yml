@@ -2,8 +2,14 @@ name: release
 on:
   push:
     tags: ['v*']
+permissions:
+  contents: write
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "não implementado"
+      - uses: actions/checkout@v4
+      - run: make dist VERSION="$GITHUB_REF_NAME"
+      - run: gh release create "$GITHUB_REF_NAME" "dist/arrow-$GITHUB_REF_NAME.tar.gz" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

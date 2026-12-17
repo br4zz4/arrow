@@ -195,7 +195,7 @@ bash -n dist/arrow
 Version is defined in `src/version.sh`:
 ```bash
 readonly VERSION="1.0.0"
-readonly REPO="oporpino/arrow"
+readonly REPO="br4zz4/arrow"
 ```
 
 The Makefile extracts this during build and embeds it in the output binary header.

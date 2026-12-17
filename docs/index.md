@@ -79,7 +79,7 @@ arrow doctor                   # system health check
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh | bash
 ```
 
 :material-arrow-right: [Full installation guide](getting-started/installation.md)

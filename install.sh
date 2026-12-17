@@ -5,10 +5,10 @@
 #  Installs arrow, its shell completions, the arw alias, and the man page.
 #
 #  Usage (always installs latest):
-#    curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh | bash
+#    curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh | bash
 #
 #  Install a specific version:
-#    curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh \
+#    curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh \
 #      | ARROW_VERSION=v1.2.0 bash
 #
 #  Custom prefix (no sudo required):
@@ -19,7 +19,7 @@ set -euo pipefail
 
 # ── Configuration ─────────────────────────────────────────────────────────────
 
-REPO="oporpino/arrow"
+REPO="br4zz4/arrow"
 REPO_URL="https://github.com/${REPO}"
 
 # ARROW_VERSION can be a tag like "v1.0.0" or "main" for the bleeding edge.

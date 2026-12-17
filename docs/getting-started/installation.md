@@ -16,7 +16,7 @@ description: How to install arch, the intuitive pacman wrapper, on Arch Linux an
 The fastest way to install the latest release:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh | bash
 ```
 
 This will:
@@ -32,18 +32,18 @@ This will:
 Pin to a release tag with the `ARROW_VERSION` variable:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh \
+curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh \
   | ARROW_VERSION=v1.0.0 bash
 ```
 
-Find all available versions on the [releases page](https://github.com/oporpino/arrow/releases).
+Find all available versions on the [releases page](https://github.com/br4zz4/arrow/releases).
 
 ## Custom install prefix
 
 Install without `sudo` by specifying a custom `PREFIX`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oporpino/arrow/main/install.sh \
+curl -fsSL https://raw.githubusercontent.com/br4zz4/arrow/main/install.sh \
   | PREFIX=~/.local bash
 ```
 
@@ -57,7 +57,7 @@ export PATH="$PATH:$HOME/.local/bin"
 ## From source
 
 ```bash
-git clone https://github.com/oporpino/arrow
+git clone https://github.com/br4zz4/arrow
 cd arrow
 make build          # produces dist/arrow
 sudo make install   # installs to /usr/local

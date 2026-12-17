@@ -2,8 +2,8 @@ site_name: arrow
 site_description: The missing interface for Arch. Another Ridiculously Readable Overlay Wrapper.
 site_url: https://oporpino.github.io/arrow
 site_author: oporpino
-repo_url: https://github.com/oporpino/arrow
-repo_name: oporpino/arrow
+repo_url: https://github.com/br4zz4/arrow
+repo_name: br4zz4/arrow
 edit_uri: edit/main/docs/
 
 theme:
@@ -65,7 +65,7 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/oporpino/arrow
+      link: https://github.com/br4zz4/arrow
   version:
     provider: mike
 
