@@ -32,7 +32,7 @@ DIST    := dist/arrow
 
 # ── Targets ───────────────────────────────────────────────────────────────────
 
-.PHONY: all build install uninstall clean-dist docs docs-build
+.PHONY: all build install uninstall clean-dist docs docs-build dist
 
 all: build
 
@@ -75,6 +75,10 @@ uninstall:
 	rm -f $(DESTDIR)$(ZSH_COMP)/_arrow
 	rm -f $(DESTDIR)$(FISH_COMP)/arrow.fish
 	@printf '  Uninstalled arrow\n'
+
+## dist — empacota bin/arrow e bin/arw em dist/arrow-$(VERSION).tar.gz
+dist:
+	@echo "dist: não implementado" >&2; exit 1
 
 ## clean-dist — remove the dist/ directory
 clean-dist:
